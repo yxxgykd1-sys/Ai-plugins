@@ -1,0 +1,11 @@
+{
+  "name": "blender-mcp",
+  "displayName": "Blender MCP",
+  "version": "1.0.0",
+  "description": "Connect Antigravity to Blender 3D via MCP to inspect scenes, create and modify objects, apply materials, and render.",
+  "suggestedPrompts": [
+    "查看当前 Blender 场景中的所有物体",
+    "在 Blender 中创建一个简单的低多边形场景并打光",
+    "为选中物体设置材质并渲染预览图"
+  ]
+}

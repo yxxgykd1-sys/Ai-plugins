@@ -1,0 +1,12 @@
+{
+  "step-token-badge": {
+    "enabled": true,
+    "PostInvocation": [
+      {
+        "type": "command",
+        "command": "/usr/bin/python3 ./scripts/show-step-tokens.py",
+        "timeout": 5
+      }
+    ]
+  }
+}

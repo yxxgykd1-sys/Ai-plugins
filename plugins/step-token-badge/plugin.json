@@ -1,0 +1,11 @@
+{
+  "name": "step-token-badge",
+  "displayName": "Step Token Badge",
+  "version": "1.0.0",
+  "description": "Display inline per-step and per-turn token consumption after every agent step without popups or extra model token cost.",
+  "suggestedPrompts": [
+    "调整每步 Token 显示的格式",
+    "同时显示会话累计 Token",
+    "关闭或重新开启每步 Token 显示"
+  ]
+}

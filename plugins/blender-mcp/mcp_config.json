@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "blender-mcp": {
+      "command": "/Users/yanxiaoxiao/.local/bin/uvx",
+      "args": ["mcp-for-blender"]
+    }
+  }
+}
