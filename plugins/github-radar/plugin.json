@@ -1,0 +1,11 @@
+{
+  "name": "github-radar",
+  "displayName": "GitHub 有趣榜单采集器",
+  "version": "1.0.0",
+  "description": "实时采集 GitHub Trending（仓库榜/开发者榜）、HelloGitHub 中文有趣精选榜与 GitHub 新锐黑马榜，生成中文结构化解读与 Markdown 日报。",
+  "suggestedPrompts": [
+    "采集今天的 GitHub 热门与有趣项目榜单并做中文解读",
+    "看看本周最有趣的 AI / Python 新锐黑马项目",
+    "采集今天的热门开发者榜并保存一份 Markdown 日报"
+  ]
+}
